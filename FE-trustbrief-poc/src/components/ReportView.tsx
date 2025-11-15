@@ -156,9 +156,6 @@ export function ReportView({ report, onRegenerateReport }: ReportViewProps) {
             <div className={`${getRiskScoreColor(report.content.normalized_residual_risk)} mb-2`}>
               {report.content.normalized_residual_risk.toFixed(1)} / 100
             </div>
-            <Badge className={getRiskColor(report.content.risk_level)} variant="outline">
-              {report.content.risk_level} Risk
-            </Badge>
           </CardContent>
         </Card>
       </div>
