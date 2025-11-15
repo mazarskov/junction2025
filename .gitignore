@@ -1,0 +1,118 @@
+# ===============================
+# FRONTEND (React + Vite)
+# ===============================
+
+# Dependencies
+node_modules/
+
+# Vite build output
+dist/
+build/
+
+# Local dev env files
+.env
+.env.local
+.env.*.local
+
+# Vite cache
+.vite/
+vite.config.timestamp*
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Editor folders
+*.sublime-project
+*.sublime-workspace
+
+# ===============================
+# BACKEND (FastAPI + Python)
+# ===============================
+instructions.md
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local env variables
+.env
+.env.local
+
+# ===============================
+# DOCKER
+# ===============================
+
+# Docker build artifacts
+*.tar
+*.bak
+*.cache
+
+# ===============================
+# SYSTEM
+# ===============================
+
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / EDITOR
+# ===============================
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains
+.idea/
+
+# ===============================
+# VERCEL / DEPLOYMENT
+# ===============================
+
+# Vercel local config
+.vercel/
+
+# Firebase (if using Firebase Hosting)
+.firebase/
+.firebaserc.backup

@@ -1,0 +1,119 @@
+{
+  "id": "d798c192-4f6d-4b3a-ae06-cc062b2cee14",
+  "appName": "Slack",
+  "timestamp": "2025-11-15T18:34:22.297863Z",
+  "url": "None",
+  "content": {
+    "resolved_entity": {
+      "product_name": "Slack",
+      "vendor_name": "Salesforce (Slack Technologies, LLC)",
+      "official_website": "https://slack.com",
+      "entity_confidence": "High",
+      "resolution_notes": "Resolved directly from the product name 'Slack', which is a widely recognized collaboration platform by Slack Technologies, LLC, a Salesforce company."
+    },
+    "risk_level": "Medium",
+    "normalized_residual_risk": 19,
+    "likelihood": 4,
+    "impact": 4,
+    "control_effectiveness": 0.7,
+    "rationale": {
+      "likelihood": "Slack is a widely adopted enterprise communication platform, making it a high-profile and attractive target for various cyber threats, including phishing, account compromise, and malware distribution attempts. Its internet-facing nature and pervasive use in business operations inherently increase the probability of a security event occurring. This aligns with a 'Probable' likelihood, per NIST SP 800-30 Rev.1.",
+      "impact": "As a central hub for organizational communication, Slack processes vast amounts of sensitive information, including internal discussions, project plans, intellectual property, and potentially personally identifiable information (PII) if shared by users. A security incident could lead to significant data confidentiality breaches, integrity issues, operational disruption, and reputational damage. This magnitude of harm is considered 'Major' according to NIST FIPS 199 and ISO/IEC 27005:2018 guidelines.",
+      "control_effectiveness": "Slack, as a major SaaS offering from Salesforce, is expected to implement and maintain robust security controls. This includes features like multi-factor authentication, single sign-on integration, data encryption (in transit and at rest), granular access controls, and adherence to various security certifications (e.g., ISO 27001, SOC 2). While platform controls are strong, effectiveness is rated at 0.7 to account for potential client-side misconfigurations and user-driven security weaknesses, which are outside the platform's direct control. This reflects 'Strong controls with some manual gaps' per ISO 27005 and FAIR model principles."
+    },
+    "classification": {
+      "primary_category": "Collaboration Platform",
+      "secondary_categories": [
+        "Instant Messaging",
+        "Team Communication",
+        "Workflow Automation"
+      ],
+      "deployment_model": "SaaS",
+      "typical_users": "Enterprise knowledge workers, project teams, developers, and cross-functional departments.",
+      "data_sensitivity": "High"
+    },
+    "security_posture_summary": {
+      "description_usage": "Slack is a channel-based messaging platform designed to facilitate team communication, collaboration, and information sharing. It allows users to organize conversations into channels, share files, and integrate with a wide range of third-party applications to streamline workflows.",
+      "vendor_reputation": "Salesforce, the parent company of Slack, is a highly mature enterprise SaaS vendor with a strong focus on security and compliance. They maintain extensive certifications including ISO 27001, SOC 2 Type II, FedRAMP, and compliance with GDPR and HIPAA [1], [2]. Salesforce has a robust security program covering infrastructure, application, and data security, reflecting a high level of trust and maturity in handling enterprise data.",
+      "cve_trends": "CVEs related to Slack are typically less frequent for the core SaaS platform itself, often appearing in desktop or mobile client applications or specific integrations. Reported vulnerabilities usually cover areas like cross-site scripting (XSS) or local file access issues in client apps [3], [4]. The vendor generally maintains a timely patch cadence for identified vulnerabilities, often leveraging client updates.",
+      "incidents_abuse_signals": "Slack has experienced a few notable security incidents, including a 2015 breach where some user profiles were compromised [5], and a more recent 2023 incident where a limited number of customer tokens were stolen, leading to unauthorized access to a subset of customer data [6]. The platform can also be an attractive target for phishing or data exfiltration if external sharing settings or user access controls are not rigorously managed by administrators.",
+      "data_handling_compliance": "Slack processes a wide array of data including sensitive internal communications, shared documents, and potentially PII. It maintains compliance with major global and regional standards such as SOC 2 Type II, ISO 27001, ISO 27017, ISO 27018, CSA STAR, GDPR, CCPA, and HIPAA [1], [2]. Slack offers data residency options for certain data types, allowing customers to specify where their data is stored, and provides Data Processing Addendums (DPAs).",
+      "deployment_admin_controls": "Slack offers robust security controls for enterprise administrators, including Single Sign-On (SSO) with SAML/SCIM, granular Role-Based Access Controls (RBAC), comprehensive audit logs, and customizable data retention policies [7]. Enterprise Key Management (EKM) is available for enhanced data control, and integrations with Data Loss Prevention (DLP) solutions are supported. Common pitfalls include overly permissive external sharing settings and insufficient monitoring of audit logs.",
+      "overall_assessment": "Slack offers a strong security posture, bolstered by Salesforce's enterprise-grade security infrastructure and compliance frameworks. It provides extensive administrative controls for securing data and user access, which, when properly configured, allow organizations to maintain high security standards. Its posture is roughly in line with, and in some areas stronger than, typical enterprise collaboration peers, particularly for organizations leveraging its advanced security features like EKM."
+    },
+    "safer_alternatives": [
+      {
+        "name": "Microsoft Teams",
+        "vendor": "Microsoft",
+        "category": "Collaboration Platform",
+        "website": "https://www.microsoft.com/en-us/microsoft-teams/",
+        "rationale": "Microsoft Teams integrates deeply within the Microsoft 365 ecosystem, offering a unified platform for communication, file sharing, and productivity. It benefits from Microsoft's extensive global security investments, compliance certifications, and enterprise-grade data protection features, often a natural fit for organizations already using Microsoft services."
+      },
+      {
+        "name": "Google Chat (Google Workspace)",
+        "vendor": "Google",
+        "category": "Collaboration Platform",
+        "website": "https://workspace.google.com/products/chat/",
+        "rationale": "Google Chat, as part of Google Workspace, provides a secure and compliant collaboration environment, leveraging Google's robust infrastructure security. It offers strong administrative controls, including DLP, data retention, and access management, making it a competitive alternative for organizations invested in the Google ecosystem."
+      }
+    ],
+    "citations": [
+      {
+        "id": "[1]",
+        "title": "Slack Trust Center",
+        "url": "https://slack.com/security/trust",
+        "source_type": "trust_center",
+        "note": "Provides an overview of Slack's security program, compliance certifications, and data protection measures."
+      },
+      {
+        "id": "[2]",
+        "title": "Salesforce Compliance",
+        "url": "https://www.salesforce.com/company/legal/compliance/",
+        "source_type": "trust_center",
+        "note": "Details Salesforce's broader compliance efforts, including certifications applicable to its acquired entities like Slack."
+      },
+      {
+        "id": "[3]",
+        "title": "NVD - Slack (CVE search)",
+        "url": "https://nvd.nist.gov/vuln/search/results?form_type=basic&results_type=overview&search_type=all&query=Slack",
+        "source_type": "cve_database",
+        "note": "Search results from the National Vulnerability Database for 'Slack', showing reported CVEs, primarily for client applications."
+      },
+      {
+        "id": "[4]",
+        "title": "HackerOne - Slack Bug Bounty Program",
+        "url": "https://hackerone.com/slack",
+        "source_type": "other",
+        "note": "Information on Slack's public bug bounty program, indicating a proactive approach to identifying and remediating vulnerabilities."
+      },
+      {
+        "id": "[5]",
+        "title": "Slack reveals 2015 security incident, forces password resets",
+        "url": "https://www.zdnet.com/article/slack-reveals-2015-security-incident-forces-password-resets/",
+        "source_type": "news",
+        "note": "Article detailing a historical security incident in 2015 where Slack experienced unauthorized access to a database."
+      },
+      {
+        "id": "[6]",
+        "title": "Slack Security Notice - February 2023",
+        "url": "https://slack.com/blog/news/slack-security-notice",
+        "source_type": "vendor_docs",
+        "note": "Official blog post from Slack detailing the February 2023 security incident involving unauthorized access to a small number of customer accounts."
+      },
+      {
+        "id": "[7]",
+        "title": "Security Features for Enterprise Grid",
+        "url": "https://slack.com/help/articles/360000287708-Security-features-for-Enterprise-Grid",
+        "source_type": "vendor_docs",
+        "note": "Documentation outlining advanced security and compliance features available for Slack's Enterprise Grid customers."
+      },
+      {
+        "id": "[8]",
+        "title": "Data Management and Security in Slack",
+        "url": "https://slack.com/help/articles/115004753767-Data-management-and-security-in-Slack",
+        "source_type": "vendor_docs",
+        "note": "Provides general information on how Slack handles data and security features available to users and administrators."
+      }
+    ]
+  }
+}
